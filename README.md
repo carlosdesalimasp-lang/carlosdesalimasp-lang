@@ -1,6 +1,7 @@
 # 👋 Olá, eu sou Carlos de Sá Lima!
 
-🎓 **Estudante de Engenharia da Computação — UNIVESP** | 📍 Jacareí, SP — Brasil  
+🎓 **Estudante de Engenharia da Computação — UNIVESP**  | 📍 Jacareí, SP — Brasil
+
 🔭 Buscando oportunidades de estágio em **Desenvolvimento Web / TI**
 
 ---
@@ -8,7 +9,7 @@
 ## 💻 Minhas Habilidades
 
 | Área | Tecnologias |
-|------|-------------|
+|---|---|
 | **Front-end** | HTML, CSS, JavaScript, Vue |
 | **Back-end** | Java, Python |
 | **Banco de Dados** | SQL / NoSQL |
@@ -29,11 +30,9 @@
 
 ## 📫 Onde me encontrar
 
-- 💼 **LinkedIn:** [linkedin.com/in/carlosdesalima](https://www.linkedin.com/in/carlosdesalima/)
-- 🌐 **Currículo Online:** [carlosdesalimasp-lang.github.io/curriculo](https://carlosdesalimasp-lang.github.io/curriculo/)
+- 💼 **[LinkedIn](https://www.linkedin.com/in/carlosdesalima/)**
+- 🌐 **[Currículo Online](https://carlosdesalimasp-lang.github.io/curriculo/)**
 - 📍 Jacareí — SP, Brasil
-- ✉️ **E-mail:** carlosdesalimasp@gmail.com
+- ✉️ **[E-mail](mailto:carlosdesalimasp@gmail.com)**
 
----
-
-> 📌 *"Sempre aprendendo e construindo soluções com tecnologia!"* 💪
+📌 *"Sempre aprendendo e construindo soluções com tecnologia!"* 💪
